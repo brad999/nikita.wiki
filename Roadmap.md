@@ -1,0 +1,44 @@
+_Note: This roadmap is currently considered to be a draft pending feedback and review._
+
+This page serves to track the development of Jasper from a code-level standpoint. If you're looking for more information about Jasper as a whole, head to the [main site](http://jasperproject.github.io/).
+
+# Versioning
+
+In the past, Jasper has not followed a strict semantic versioning system. Going forward, our policy will be to **bump the major version number when a disk image-incompatible release is posted**. Note that the minor version number will likely be left at 0, but is included for future flexibility.
+
+The current Jasper software is considered to be v1.0. This document outlines the remaining changes we're targeting for v1.x, as well as for v2.0. These changes are broken down into "Additional Features" and "Bugfixes & Cleanup".
+
+## Version 1.x
+### Additional Features
+- - [ ] **Transcription in a separate thread** (Issue #136)
+  - Assigned to: @Holzhaus
+  - Status: **in-review**
+- - [ ] **Additional TTS speakers**
+  - Assigned to: @Holzhaus
+  - Status: **in-review**
+
+### Bugfixes & Cleanup
+- - [ ] **Miscellaneous code cleanup**: use `tempfile`, avoid hard-coding paths, etc.
+  - Assigned to: *Everyone*
+- - [ ] **Miscellaneous bug fixes**: add shebangs, fix any incorrect arguments in codebase, etc.
+  - Assigned to: *Everyone*
+
+## Version 2.0
+### Additional Features
+- - [ ] **Plugin architecture** (Issue #130)
+  - Goal: _Break Jasper down into a number of plugin types (e.g., input-handling modules, TTS engines, etc.) and provide an interface for adding new plugins._
+  - Assigned to: *Nobody*
+- - [ ] **Configuration module** (Issue #128)
+  - Goal: _Create a more mature system for handling configuration, both across jasper-client and for specific modules._
+  - Assigned to: @Holzhaus
+  - Status: **in-review**
+- - [ ] **Multi-lingual support** (Issue #134)
+  - Goal: _Make it easy to perform translation in a variety of languages and write modules that are either non-English or language agnostic._
+  - Assigned to: @Holzhaus
+- - [ ] **Better system for sharing modules**
+  - Goal: _Make it easy to share modules throughout the community, potentially by hosting them in a separate repository._
+  - Assigned to: @crm416
+
+### Bugfixes & Cleanup
+
+*None (for now)*.
