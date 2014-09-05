@@ -28,7 +28,7 @@ The current Jasper software is considered to be v1.0. This document outlines the
 - - [ ] **Plugin architecture** (Issue #130)
   - Goal: _Break Jasper down into a number of plugin types (e.g., input-handling modules, TTS engines, etc.) and provide an interface for adding new plugins._
   - Assigned to: *Nobody*
-  - Status: **Sample Implementation**
+  - Status: **Sample Implementation** (available (here)[https://github.com/Holzhaus/jasper-client/compare/plugin-manager])
 - - [ ] **Configuration module** (Issue #128)
   - Goal: _Create a more mature system for handling configuration, both across jasper-client and for specific modules._
   - Assigned to: @Holzhaus
