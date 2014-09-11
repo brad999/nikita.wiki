@@ -13,12 +13,19 @@ The current Jasper software is considered to be v1.0. This document outlines the
 - - [ ] **Transcription in a separate thread** (Issue #136)
   - Assigned to: @Holzhaus
   - Status: **in-review**
-- - [ ] **Additional TTS speakers**
+- - [ ] **Additional TTS speakers** (Issue #155)
   - Assigned to: @Holzhaus
   - Status: **in-review**
 
 ### Bugfixes & Cleanup
-- - [ ] **Miscellaneous code cleanup**: use `tempfile`, avoid hard-coding paths, etc.
+- - [X] **Get rid of bash scripts** (Issue #161): Use python-only implementations for platform-independence
+  - Assigned to: *Holzhaus*
+- - [ ] **Stop fiddling around with boot folder** (Issue #162): Merge all startup scripts into one
+  - Assigned to: *Holzhaus*
+  - Status: **in-review**
+- - [ ] **Use `tempfile` module for temporary files**
+  - Assigned to: *Everyone*
+- - [ ] **Avoid hard-coding paths**
   - Assigned to: *Everyone*
 - - [ ] **Miscellaneous bug fixes**: add shebangs, fix any incorrect arguments in codebase, etc.
   - Assigned to: *Everyone*
@@ -36,7 +43,7 @@ The current Jasper software is considered to be v1.0. This document outlines the
 - - [ ] **Multi-lingual support** (Issue #134)
   - Goal: _Make it easy to perform translation in a variety of languages and write modules that are either non-English or language agnostic._
   - Assigned to: @Holzhaus
-- - [ ] **Better system for sharing modules**
+- - [ ] **Better system for sharing modules** (Issue #163)
   - Goal: _Make it easy to share modules throughout the community, potentially by hosting them in a separate repository._
   - Assigned to: @crm416
 
