@@ -9,8 +9,7 @@ _Note: This page is currently considered to be a draft pending feedback and revi
 | Festival TTS    | TTS      | [Festival Speech Synthesis System](http://www.cstr.ed.ac.uk/projects/festival/)
 | SVox Pico TTS   | TTS      | [SVOX Pico Text-to-Speech](https://github.com/rhdunn/svox)
 | MacOS X TTS     | TTS      | `say`/`afplay` commands on [Mac OS X](https://www.apple.com/osx/)
-| Google TTS      | TTS      | [gTTS](https://pypi.python.org/pypi/gTTS/1.0.2), [pymad]
-(http://spacepants.org/src/pymad/)
+| Google TTS      | TTS      | [gTTS](https://pypi.python.org/pypi/gTTS/1.0.2), [pymad](http://spacepants.org/src/pymad/)
 | HN              | Modules  | [BeautifulSoup4](http://www.crummy.com/software/BeautifulSoup/), [semantic](https://pypi.python.org/pypi/semantic/)
 | Birthday        | Modules  | [facebook-sdk](https://pypi.python.org/pypi/facebook-sdk)
 | Notifications   | Modules  | [facebook-sdk](https://pypi.python.org/pypi/facebook-sdk)
