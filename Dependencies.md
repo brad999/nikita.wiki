@@ -2,7 +2,7 @@ _Note: This page is currently considered to be a draft pending feedback and revi
 
 | Component       | Category | Dependencies
 | --------------- | -------- | ------------
-| Jasper Core     | Core     | ALSA, Python 2 with [requests](https://pypi.python.org/pypi/requests/). argparse, PyYAML, pip, PyAudio, APScheduler, [python-mpd](https://pypi.python.org/pypi/python-mpd/), [mock](https://pypi.python.org/pypi/mock)
+| Jasper Core     | Core     | ALSA, Python 2 with [requests](https://pypi.python.org/pypi/requests/). argparse, PyYAML, pip, PyAudio, APScheduler, [mock](https://pypi.python.org/pypi/mock)
 | Pocketspinx STT | STT      | [Pocketsphinx](https://github.com/cmusphinx/pocketsphinx), [CMUCLMTK](http://sourceforge.net/projects/cmusphinx/files/cmuclmtk/), [Phonetisaurus & g014b2b.fst](https://code.google.com/p/phonetisaurus/downloads/list)
 | Google STT      | STT      | Google Translate API Key
 | Espeak TTS      | TTS      | [eSpeak text to speech](http://espeak.sourceforge.net/)
@@ -17,3 +17,4 @@ _Note: This page is currently considered to be a draft pending feedback and revi
 | News            | Modules  | [feedparser](https://pypi.python.org/pypi/feedparser), [semantic](https://pypi.python.org/pypi/semantic/)
 | Gmail           | Modules  | [dateutil](https://pypi.python.org/pypi/python-dateutil)
 | Time            | Modules  | [semantic](https://pypi.python.org/pypi/semantic/)
+| MPDControl      | Modules  | [python-mpd](https://pypi.python.org/pypi/python-mpd/)
