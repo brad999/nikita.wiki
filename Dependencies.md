@@ -5,6 +5,7 @@ _Note: This page is currently considered to be a draft pending feedback and revi
 | Jasper Core     | Core     | ALSA, Python 2 with [requests](https://pypi.python.org/pypi/requests/). argparse, PyYAML, pip, PyAudio, APScheduler, [mock](https://pypi.python.org/pypi/mock)
 | Pocketspinx STT | STT      | [Pocketsphinx](https://github.com/cmusphinx/pocketsphinx), [CMUCLMTK](http://sourceforge.net/projects/cmusphinx/files/cmuclmtk/), [Phonetisaurus & g014b2b.fst](https://code.google.com/p/phonetisaurus/downloads/list)
 | Google STT      | STT      | Google Translate API Key
+| AT&T STT        | STT      | AT&T API App [Key/Secret](http://developer.att.com/apis/speech)
 | Espeak TTS      | TTS      | [eSpeak text to speech](http://espeak.sourceforge.net/)
 | Festival TTS    | TTS      | [Festival Speech Synthesis System](http://www.cstr.ed.ac.uk/projects/festival/)
 | SVox Pico TTS   | TTS      | [SVOX Pico Text-to-Speech](https://github.com/rhdunn/svox)
