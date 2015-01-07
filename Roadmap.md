@@ -10,31 +10,29 @@ The current Jasper software is considered to be v1.0. This document outlines the
 
 ## Version 1.x
 ### Additional Features
-- - [ ] **Transcription in a separate thread** (Issue #136)
+- - [X] **Additional TTS speakers** (Issue #155)
   - Assigned to: @Holzhaus
-  - Status: **in-review**
-- - [ ] **Additional TTS speakers** (Issue #155)
-  - Assigned to: @Holzhaus
-  - Status: **in-review**
 
 ### Bugfixes & Cleanup
 - - [X] **Get rid of bash scripts** (Issue #161): Use python-only implementations for platform-independence
   - Assigned to: *Holzhaus*
-- - [ ] **Stop fiddling around with boot folder** (Issue #162): Merge all startup scripts into one
+- - [X] **Stop fiddling around with boot folder** (Issue #162): Merge all startup scripts into one
   - Assigned to: *Holzhaus*
-  - Status: **in-review**
-- - [ ] **Use `tempfile` module for temporary files**
+- - [X] **Use `tempfile` module for temporary files**
   - Assigned to: *Everyone*
-- - [ ] **Avoid hard-coding paths**
+- - [X] **Avoid hard-coding paths**
   - Assigned to: *Everyone*
-- - [ ] **Miscellaneous bug fixes**: add shebangs, fix any incorrect arguments in codebase, etc.
+- - [X] **Miscellaneous bug fixes**: add shebangs, fix any incorrect arguments in codebase, etc.
   - Assigned to: *Everyone*
 
 ## Version 2.0
 ### Additional Features
+- - [ ] **Configurable audio engine / doing transcription in a separate threa** (Issue #247)
+  - Assigned to: @Holzhaus
+  - Status: **in-review**
 - - [ ] **Plugin architecture** (Issue #130)
   - Goal: _Break Jasper down into a number of plugin types (e.g., input-handling modules, TTS engines, etc.) and provide an interface for adding new plugins._
-  - Assigned to: *Nobody*
+  - Assigned to: @Holzhaus
   - Status: **Sample Implementation** (available [here](https://github.com/Holzhaus/jasper-client/compare/plugin-manager))
 - - [ ] **Configuration module** (Issue #128)
   - Goal: _Create a more mature system for handling configuration, both across jasper-client and for specific modules._
