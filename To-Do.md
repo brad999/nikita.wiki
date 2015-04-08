@@ -1,4 +1,4 @@
-# jasper-client To Do:
+# To Do:
 
 **Speech recognition**
   - use sphinx for passive and a to be determined third party for active 
