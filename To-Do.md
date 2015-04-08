@@ -33,6 +33,7 @@
 - add volume and mute control
 
 **movie.py**
+- method to access Plex database remotely
 - find movies regardless of genre
 - search plex based on movies not watched in last year
 - prompt to play movies directly (configure device targets in profile)
