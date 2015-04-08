@@ -1,4 +1,4 @@
-# To Do:
+# **To Do:**
 
 **Speech recognition**
   - use sphinx for passive and a to be determined third party for active 
@@ -27,12 +27,16 @@
   - module to control plex
   - install on Kodi image for maximum integration
 
-**Module updates**
-  - TV.py: * add volume and mute control
-  - movie.py: * find movies regardless of genre
-              * search plex based on movies not watched in last year
-              * prompt to play movies directly (configure device targets in profile)
+# **Module updates:**
 
-# Completed:
+**TV.py**
+- add volume and mute control
+
+**movie.py**
+- find movies regardless of genre
+- search plex based on movies not watched in last year
+- prompt to play movies directly (configure device targets in profile)
+
+# **Completed:**
 **Name**
   - change name recognition to include both "nikita" and "nikki"
