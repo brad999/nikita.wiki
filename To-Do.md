@@ -38,6 +38,10 @@
 - search plex based on movies not watched in last year
 - prompt to play movies directly (configure device targets in profile)
 
+**_systemStatus.py_**
+- future development
+- returns overall system status by checking for problems in centralized logs
+
 # **Completed:**
 **Name**
   - change name recognition to include both "nikita" and "nikki"
