@@ -20,5 +20,5 @@ _Note: This page is currently considered to be a draft pending feedback and revi
 | Time                | Modules  | [semantic](https://pypi.python.org/pypi/semantic/)
 | MPDControl          | Modules  | [python-mpd](https://pypi.python.org/pypi/python-mpd/)
 | mood                | Modules  | Weather Underground API, USA Today API
-| TV                  | Modules  | [cec] (https://pypi.python.org/pypi/cec/0.2.3)
+| TV                  | Modules  | [cec] (https://pypi.python.org/pypi/cec/0.2.3), libcec-dev
 | movie               | Modules  | Rotten Tomatoes API, sqlite3, Plex DB file 
